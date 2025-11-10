@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="./Home.css">
+</head>
+<body>
+    <header class="topbar">
+  <div class="brand">
+    <div class="logo">U</div>
+    <div>Designed in Uizard</div>
+  </div>
+
+  <div class="controls">
+    <div class="seg" role="tablist" aria-label="view toggle">
+      <button id="btnPreview" class="active" role="tab">Preview</button>
+      <button id="btnOverview" role="tab">Overview</button>
+    </div>
+    <button id="useTemplate" class="btn-primary">Use this template</button>
+  </div>
+</header>
+
+<main class="container" id="app">
+  <div class="phone-frame" id="phoneWrap" aria-hidden="false">
+    <div class="phone-shell" id="phoneShell" role="application" aria-label="Phone preview">
+      <div class="hint">Preview</div>
+
+      <div class="arrow left" id="prevBtn" title="Previous" aria-hidden="false">&#8249;</div>
+      <div class="arrow right" id="nextBtn" title="Next" aria-hidden="false">&#8250;</div>
+
+      <div class="screens" id="screens">
+        <div class="screens-inner" id="screensInner">
+
+        <div class="phone">
+  <div class="screen">
+    <div class="top">
+      <h3>Organic Mind</h3>
+      <!-- placeholder illustration -->
+      <img src="./pic/Annotation 2025-11-10 182440.png"
+           alt="app illustration">
+    </div>
+
+    <div class="content">
+      <h2>Productive Mind</h2>
+      <p>With only the features you need, Organic Mind is customized for individuals seeking a stress-free way to stay focused on their goals, projects, and tasks.</p>
+      <button class="btn" id="getStarted">Get Started</button>
+
+      <div class="signin">Already have an account?
+        <a href="./index.html`" id="signIn">Sign in</a>
+      </div>
+    </div>
+  </div>
+</div>
+ <div class="form">
+      <h2>Sign in</h2>
+      <div class="input-group">
+        <input type="email" id="email" placeholder="email.email@mail.com">
+      </div>
+      <div class="input-group">
+        <input type="password" id="password" placeholder="•••••••••••">
+        <span class="toggle" id="togglePass">👁️</span>
+      </div>
+      <button class="btn" id="signInBtn">Sign in</button>
+
+      <div class="divider">or</div>
+
+      <div class="social">
+        <button>Google</button>
+        <button>Facebook</button>
+      </div>
+    </div>
+  </div>
+
+          <div class="screen" style="background:linear-gradient(180deg,#0b6b3a,#0fb36a)">
+            <div class="mock-card">
+              <div style="font-size:48px;line-height:0.9;margin-bottom:10px">✅</div>
+              <div class="mock-title">All set</div>
+              <div class="mock-desc">This is a demo screen. Everything here is clickable and interactive.</div>
+              <div class="primary-btn" onclick="showToast('Template applied')">Try it</div>
+            </div>
+          </div>
+        </div>
+      </div>
+<button id="fullscreenBtn" title="Fullscreen" 
+style="position:fixed; top:20px; right:20px; background:#fff; border:none; border-radius:12px; 
+box-shadow:0 4px 15px rgba(0,0,0,0.1); width:40px; height:40px; display:flex; 
+align-items:center; justify-content:center; cursor:pointer;">
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20" height="20">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+      d="M4 8V4h4M4 16v4h4M20 8V4h-4M20 16v4h-4" />
+  </svg>
+</button>
+
+
+      <div class="overlay" id="previewOverlay" role="dialog" aria-modal="true">
+        <div class="modal" id="previewModal">
+          <h3>Preview</h3>
+          <p>This product design preview works like a real app - just scroll through the screens and click on the core elements.</p>
+          <div class="got" id="gotItBtn">Got it</div>
+          <div class="dont" id="modalDont">Don't show this again</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+<div class="bottombar">
+  <div class="nav-btn" id="leftNav">&#8249;</div>
+  <div class="nav-btn" id="homeNav">🏠</div>
+  <div class="nav-btn" id="rightNav">&#8250;</div>
+</div>
+<div class="toast" id="toast">Saved</div>
+
+<script src="./Home.js"></script>
+</body>
+</html>
